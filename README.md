@@ -19,7 +19,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg" />
-  <img src="assets/about-dark.svg" width="100%" alt="Now at Amazon Web Services, based in Arizona, focused on TypeScript and the web. Self-hosted homelab. Ryzen 7 9850X3D desktop and MacBook Pro M2." />
+  <img src="assets/about-dark.svg" width="100%" alt="Now at Amazon Web Services, based in Arizona, focused on TypeScript and the web. Self-hosted homelab. Ryzen 7 9850X3D desktop, MacBook Pro M5 and M2." />
 </picture>
 
 <br/><br/>
